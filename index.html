@@ -1,0 +1,137 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Tabmates · Shared expenses</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fa;color:#192744;font:16px/1.45 system-ui,sans-serif}header{background:white;border-bottom:1px solid #dee4ec}nav,main{width:min(94%,960px);margin:auto}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}nav{height:74px}a{color:inherit;text-decoration:none;font-weight:800;font-size:24px;letter-spacing:-1px}a i{display:inline-block;background:#ff7047;color:#192744;border-radius:12px;width:36px;text-align:center;margin-right:9px;transform:rotate(-9deg);font-style:normal}main{margin:42px auto}section,article,dialog{background:white;border:1px solid #dfe4eb;border-radius:22px;overflow:hidden;box-shadow:0 5px 16px #17284205}section{display:grid;grid-template-columns:43% 57%}.intro{background:#d9efff;display:flex;flex-direction:column;justify-content:space-between}.copy{padding:44px 35px 0}h1,h2,p{margin:0 0 14px}h1{font-size:clamp(34px,4vw,46px);letter-spacing:-2px;line-height:1.07}h2{font-size:24px;letter-spacing:-.8px}p,small{color:#50617a}form,article{padding:34px}section form{padding:43px}label,.label{display:block;font-size:14px;font-weight:650;margin:18px 0 7px}input,select,button{font:inherit;border:1px solid #d5dce7;background:white;border-radius:11px;color:inherit;padding:12px 14px;width:100%;min-width:0}button{cursor:pointer;font-weight:650;width:auto}button:hover{filter:brightness(.95)}button:disabled{opacity:.5}.primary{background:#203866;color:white;border:none;padding:15px 20px}form .primary{width:100%;margin-top:24px}.link{color:#275599;border:none;padding:9px 0;background:transparent;font-size:15px}.name{display:flex;align-items:center;gap:12px;margin:10px 0}.dot{display:grid;place-items:center;border-radius:50%;background:#ffe2d3;width:38px;height:38px;flex:none;font-weight:700}.name:nth-child(even) .dot{background:#d8edff}.name:nth-child(3n) .dot{background:#d4f4e5}.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;margin-top:22px}.item{padding:16px 0;border-top:1px solid #e6ebf2}small{display:block;font-size:14px}.row>*{min-width:0;overflow-wrap:anywhere}.green{color:#08785b}.summary{background:#d9efff;margin-top:20px}.summary b{font-size:32px}dialog{width:min(94%,460px);padding:0;color:inherit;overflow:auto}dialog::backdrop{background:#10234477}input[type=checkbox]{width:auto;accent-color:#223e71}.check{margin:8px 0;font-size:16px}svg{display:block;width:100%}#recent{margin:30px 0}#recent a{font-size:18px;letter-spacing:0;display:block;padding:15px;border-bottom:1px solid #ddd}
+@media(max-width:740px){section,.grid{display:block}main{margin:18px auto}article,section form,form{padding:22px}article{margin-bottom:14px}.intro{position:relative;overflow:hidden}.copy{padding:23px;z-index:1;width:63%}.copy p{font-size:14px;margin:0}.intro svg{position:absolute;width:60%;right:-14%;bottom:0}h1{font-size:30px}.row{flex-wrap:wrap}nav{height:62px}.summary b{font-size:26px}}
+</style>
+<header><nav><a href="#"><i>÷</i>Tabmates</a><button class=link id=top>My groups</button></nav></header><main></main><dialog></dialog>
+<template id=start><section><div class=intro><div class=copy><h1>Split expenses.<br>Stay friends.</h1><p>Track shared costs and see who owes what, all in one place.</p></div>
+<svg viewBox="0 0 420 345" aria-hidden=true>
+<circle cx="295" cy="110" r="76" fill="#ffb857"/>
+<path fill="#fff" d="M20 84q5-13 24-12a25 25 0 0 1 49-4q22-2 25 16M305 55q6-11 17-10a18 18 0 0 1 35-2q17-2 21 12"/>
+<path fill="#779fc9" d="M0 169L133 40l110 114 39-33 61 55 77-81v170H0"/>
+<path fill="#fffaf0" d="M75 96l58-56 55 57-40-19-14 17-18-14z"/>
+<path fill="#466ba0" d="M0 104l164 110 65-42 73 27 118-80v155H0"/>
+<path fill="#91cedb" d="M0 206h420v80H0"/>
+<path stroke="#e8faff" stroke-width="3" d="M211 217h84m-33 9h77m-257 7h112"/>
+<defs><g id=t fill="#183e50"><path d="M0 0l-19 56h8l-19 40h14l-22 42h76l-22-42h14L11 56h8z"/><path stroke="#183e50" stroke-width="9" d="M0 110v48"/></g></defs>
+<use href="#t" x="33" y="99"/><use href="#t" transform="translate(90 160) scale(.7)"/><use href="#t" x="399" y="104"/><use href="#t" transform="translate(350 172) scale(.6)"/>
+<path fill="#297769" d="M0 218q130 73 420 8v119H0"/><path fill="#192e4e" d="M0 279q210 21 420-4v70H0"/>
+<path stroke="#ffe8ac" stroke-width="5" stroke-dasharray="75 45" d="M0 318h420"/>
+<g stroke="#192744" stroke-width="5" stroke-linejoin="round"><rect x="134" y="153" width="124" height="19" rx="10" fill="#fcb646"/><path fill="#fff3d9" d="M109 269v-76q0-18 18-18h139q18 0 25 19l20 44v31z"/>
+<path fill="#ff7047" d="M109 230h198l7 11v35H109z"/>
+<path fill="#89c9e0" d="M124 189h48v30h-48zM184 189h47v30h-47zM247 189h35l14 30h-49z"/>
+<path stroke="#fff3d9" d="M305 244h8M110 244h9"/>
+<g fill="#192744"><circle cx="151" cy="274" r="20"/><circle cx="272" cy="274" r="20"/></g><g fill="#fff3d9"><circle cx="151" cy="274" r="10"/><circle cx="272" cy="274" r="10"/></g></g></svg></div>
+<form><h2>Create a group</h2><small>All expenses are in USD ($). Access is saved in this browser. Clearing site data or switching devices can lock you out.</small><label>Group name</label><input required maxlength=60 placeholder="e.g. Weekend trip" id=title aria-label="Group name"><label>Your display name<input id=person required maxlength=30></label><small>You’ll be the admin. Invite friends after creating the group.</small><button class=primary>Create group</button></form></section><div id=recent></div></template>
+<script>
+const $=s=>document.querySelector(s),main=$('main'),modal=$('dialog'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),money=n=>(n/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
+let d,id
+function balances(d){
+let net=d.names.map(()=>0),total=0
+for(let x of d.items){
+if(x.status&&x.status!=='active')continue
+if(x.op==='expense')total+=x.amount
+net[x.payer]+=x.amount
+let n=x.split.length
+x.split.forEach((i,k)=>net[i]-=x.shares?x.shares[k]:Math.floor(x.amount/n)+(k<x.amount%n?1:0))
+}
+let left=net.slice(),payments=[]
+while(Math.max(...left)>0){
+let a=left.indexOf(Math.min(...left)),b=left.indexOf(Math.max(...left)),v=Math.min(-left[a],left[b])
+payments.push([a,b,v]);left[a]+=v;left[b]-=v
+}
+return {net,total,payments}
+}
+let token,account
+const link=(s,fn)=>'<button type=button class=link onclick="'+fn+'">'+s+'</button> ',nm=i=>esc(d.names[i]),date=t=>new Date(t).toLocaleString(),val=s=>$(s).value.trim(),cents=s=>Math.round(Number(s)*100)
+async function api(op,data={}){
+if(!localStorage.tabDevice)localStorage.tabDevice=Array.from(crypto.getRandomValues(new Uint8Array(32)),v=>v.toString(16).padStart(2,'0')).join('')
+const r=await fetch('/api',{method:'POST',headers:{'x-tabmates-device':localStorage.tabDevice,'Content-Type':'application/json'},body:JSON.stringify({op,id,token,rev:d?.rev,...data})})
+const x=await r.json()
+if(!r.ok){if([403,409].includes(r.status)&&d){modal.close();d=null;route()}throw Error(x.error)}
+return x
+}
+function submit(fn){return async e=>{
+e.preventDefault();const btn=e.target.querySelector('.primary');btn.disabled=true
+try{await fn()}catch(err){if(err.message)alert(err.message)}finally{btn.disabled=false}
+}}
+function pop(title,body,action,fn){
+modal.innerHTML='<form><div class=row><h2>'+title+'</h2>'+link('Close','modal.close()')+'</div>'+body+'<button class=primary>'+action+'</button></form>'
+$('dialog form').onsubmit=submit(fn);modal.showModal()
+}
+async function save(op,x){
+let k=location.hash,g=await api(op,x);if(k!==location.hash)return
+modal.close();d=g;render()
+}
+function action(op,key){
+if(confirm('Confirm '+op+'? This will be recorded in group history.'))save(op,{key}).catch(e=>alert(e.message))
+}
+async function route(){
+modal.close();d=null;[id,token]=location.hash.slice(1).split('/')
+const hash=location.hash
+main.textContent='Loading…'
+try{
+if(!id){
+account=await api('list')
+if(hash!==location.hash)return
+main.innerHTML=$('#start').innerHTML
+$('#recent').innerHTML='<h2>My groups</h2>'+account.groups.map(g=>'<a href="#'+esc(g.id)+'">'+esc(g.title)+'</a>').join('')
+if(account.groups.length)main.prepend($('#recent'))
+$('main form').onsubmit=submit(async()=>{let g=await api('create',{title:val('#title'),name:val('#person')});location.hash=g.id})
+return
+}
+const g=await api('read')
+if(hash!==location.hash)return
+d=g;render()
+}catch(e){if(e.message&&hash===location.hash)main.textContent=e.message}
+}
+function render(){
+if(d.join){
+main.innerHTML='<article><form><h2>Request to join</h2><p>Use your usual browser. Clearing site data can remove access. Send your request code to the admin privately.</p><label>Your display name<input id=person required maxlength=30></label><button class=primary>Request access</button></form></article>'
+$('main form').onsubmit=submit(()=>save('join',{name:val('#person')}));return
+}
+if(d.pending){main.innerHTML='<article><h2>Waiting for admin approval</h2><p>Send this code directly to your admin to verify your request. <b>'+esc(d.code)+'</b></p>'+link('Check status','route()')+'</article>';return}
+if(token&&!d.legacy){history.replaceState(null,'','#'+id);token=null}
+const {total,net,payments}=balances(d),admin=d.me===0,btn=(s,op,k)=>link(s,"action('"+op+"','"+k+"')")
+main.innerHTML=`<h1>${esc(d.title)}</h1><div class=row><small>${d.legacy?'Original group · Read only. Create a new group to manage membership.':nm(d.me)+(admin?' · Admin':' · Member')}</small>${link('Export CSV','download()')}</div>
+${admin?`<article><h2>Members & invitations</h2>${d.invite?`<small>Expires ${date(d.until)} · Each request requires approval.</small><input readonly onclick="this.select()" value="${location.origin}/#${esc(id)}/${d.invite}">${link('Copy invitation','copyInvite(this)')} · ${btn('Revoke and clear requests','revoke','')}`:btn('Create 48-hour invitation','invite','')}
+${d.requests.map(q=>'<div class=item>'+esc(q.name)+' · '+esc(q.email||('Verify with your friend before approving · '+q.key.slice(0,8)))+'<br>'+btn('Approve','approve',q.key)+btn('Decline','deny',q.key)+'</div>').join('')}</article>`:''}
+<article class="summary row"><div><small>Total expenses · USD</small><b>${money(total)}</b></div>${d.legacy?'':'<button class=primary onclick="expense()">＋ Add expense</button>'}</article>
+<div class=grid><article><h2>Activity</h2>${d.items.map((x,i)=>{
+const pay=x.op==='pay',pending=x.status==='pending'
+return `<div class=item><div class=row><strong>${pay?nm(x.payer)+' to '+nm(x.split[0]):esc(x.label)}</strong><b>${money(x.amount)}</b></div>
+<small>${date(x.time)} ${d.legacy?'':' · Added by '+nm(x.author)}</small>
+${pay?'':nm(x.payer)+' paid · '+x.split.map((p,k)=>nm(p)+(x.shares?' '+money(x.shares[k]):'')).join(', ')}
+<strong>${x.status==='active'?(pay?'Confirmed':''):x.status||''}</strong><br>
+${pending&&d.me===x.split[0]?btn('Confirm receipt','confirm',x.key)+btn('Reject','reject',x.key):pending&&d.me===x.payer?btn('Cancel','cancel',x.key):''}
+${!pay&&x.status==='active'&&(admin||d.me===x.author)?link('Edit','expense('+i+')')+btn('Void','void',x.key):''}</div>`
+}).join('')||'<p>No expenses yet.</p>'}
+<details><summary>Change history</summary>${(d.history||[]).map(h=>'<div class=item>'+nm(h.actor)+' · '+esc(h.action)+'<small>'+date(h.time)+'</small>'+detail(h.detail)+'</div>').join('')}</details></article>
+<div><article><h2>Balances</h2>${net.map((n,i)=>`<div class="item row"><strong>${nm(i)}${d.active&&!d.active[i]?' (former)':''}</strong><small>${n?(n>0?'Gets back ':'Owes ')+money(Math.abs(n)):'Settled'}</small>${admin&&i&&d.active[i]?link('Remove','removeMember('+i+')'):''}</div>`).join('')}</article>
+<article style="margin-top:18px"><h2>Settle up</h2><small>Based on net balances across all expenses. Only confirmed payments count.</small>${payments.map(([a,b,v])=>'<div class=item>'+nm(a)+' owes '+nm(b)+' '+money(v)+'<br>'+(d.me===a?link('Report payment','pay('+b+','+v+')'):'')+'</div>').join('')||'<p>All settled.</p>'}</article></div></div>`
+}
+function detail(x){return typeof x==='string'?esc(x):esc(x.label)+' '+money(x.amount)+' · '+nm(x.payer)+' → '+x.split.map((p,i)=>nm(p)+' '+money(x.shares[i])).join(', ')}
+async function copyInvite(btn){try{await navigator.clipboard.writeText(btn.previousElementSibling.value);btn.textContent='Copied'}catch{btn.previousElementSibling.select()}}
+function removeMember(person){if(confirm('Remove access and revoke the current link?'))save('remove',{person}).catch(e=>alert(e.message))}
+const amountInput=(v='')=>'<input required id=amount type=number min=.01 max=999999.99 step=.01 inputmode=decimal value="'+v+'">'
+function pay(to,v){pop('Report payment','<p>Only report money already sent to '+nm(to)+'. They must confirm receipt. This app does not transfer money.</p><label>Amount ($)'+amountInput((v/100).toFixed(2))+'</label>','Submit for confirmation',()=>save('pay',{to,amount:cents(val('#amount'))}))}
+function expense(i){
+const x=d.items[i],people=d.names.map((_,j)=>j).filter(j=>d.active[j])
+pop(x?'Edit expense':'Add expense',`<label>Description<input id=desc maxlength=60 required value="${esc(x?.label||'')}"></label><label>Total ($)${amountInput(x?x.amount/100:'')}</label><label>Paid by<select id=payer>${people.map(j=>'<option value="'+j+'" '+(j===(x?.payer??d.me)?'selected':'')+'>'+nm(j)+'</option>').join('')}</select></label>
+<label><input type=checkbox id=exact ${x?.exact?'checked':''} onchange="toggle()"> Exact amounts instead of equal split</label>
+${people.map(j=>{let k=x?.split.indexOf(j);return '<label><input type=checkbox class=who value="'+j+'" '+(!x||k>=0?'checked':'')+' onchange="toggle()"> '+nm(j)+'<input type=number min=.01 step=.01 class=part placeholder="Share ($)" value="'+(k>=0?x.shares[k]/100:'')+'"></label>'}).join('')}`,'Save expense',()=>{
+let split=[],shares=[]
+modal.querySelectorAll('.who').forEach(el=>{if(el.checked){split.push(+el.value);shares.push(cents(el.nextElementSibling.value))}})
+return save(x?'edit':'expense',{key:x?.key,label:val('#desc'),amount:cents(val('#amount')),payer:+val('#payer'),split,shares:$('#exact').checked?shares:null})
+});toggle()
+}
+function toggle(){modal.querySelectorAll('.who').forEach(el=>{let p=el.nextElementSibling;p.hidden=p.disabled=!el.checked||!$('#exact').checked;p.required=!p.disabled})}
+function download(){
+let rows=[['Date UTC','Type','Description','Paid by','USD','Status','Participants and shares','Entered by'],...d.items.map(x=>[new Date(x.time).toISOString(),x.op,x.label,d.names[x.payer],(x.amount/100).toFixed(2),x.status||'legacy',x.split.map((j,i)=>d.names[j]+(x.shares?' '+money(x.shares[i]):'')).join('; '),d.names[x.author]||''])]
+let csv=rows.map(r=>r.map(v=>'"'+String(v).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""')+'"').join(',')).join('\r\n')
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='Tabmates.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+$('#top').onclick=()=>{if(location.hash)location.hash='';else route()}
+onhashchange=route;route()
+setInterval(async()=>{if(d&&id&&!d.join&&!modal.open&&!document.hidden){let hash=location.hash;try{let g=await api('read');if(hash===location.hash&&d&&!modal.open&&g.rev!==d.rev){d=g;render()}}catch{}}},12000)
+</script></html>
